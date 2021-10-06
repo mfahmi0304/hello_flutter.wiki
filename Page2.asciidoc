@@ -307,7 +307,7 @@ ____
 *_Class Diagram_*
 ____
 
-image:media/image2.png[image,width=623,height=422]
+image:https://github.com/mfahmi0304/hello_flutter/blob/main/My%20First%20Board%20(1).jpg[image,width=623,height=422]
 
 [arabic, start=2]
 . {blank}
